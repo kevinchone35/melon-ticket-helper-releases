@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.3",
   "minSupportedVersion": "1.5.0",
   "mandatory": false,
-  "notes": "验证码弹出即识别，无需点击开始扫描；更多的 OCR 次数。",
-  "crxUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.1/melon-ticket-helper.crx",
-  "zipUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.1/melon-ticket-helper-1.5.1.zip",
-  "publishedAt": "2026-07-02"
+  "notes": "进入选座前自动关闭예매 안내；Global 选座确认改为真实点击；设备页可直接激活；选座页就绪后自动开始扫描监控。",
+  "crxUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.3/melon-ticket-helper.crx",
+  "zipUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.3/melon-ticket-helper-1.5.3.zip",
+  "publishedAt": "2026-11-02"
 }

@@ -2,8 +2,8 @@
   "version": "1.5.4",
   "minSupportedVersion": "1.5.0",
   "mandatory": false,
-  "notes": "扫描中到点自动重进选座；进入选座页后自动开始扫描；韩版确认改为可信点击；已选座位计入目标张数、只补差额；弹窗被拦时自动重试。",
+  "notes": "扫描中到点自动重进选座；进入选座页后自动开始扫描；韩版确认改为可信点击；已选座位计入目标张数、只补差额；弹窗被拦时自动重试。修复更新后授权校验失败：offscreen 文件未列入 web_accessible_resources。",
   "crxUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.4/melon-ticket-helper.crx",
-  "zipUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.4/melon-ticket-helper.zip",
+  "zipUrl": "https://github.com/kevinchone35/melon-ticket-helper-releases/releases/download/v1.5.4/melon-ticket-helper-1.5.4.zip",
   "publishedAt": "2026-11-28"
 }
